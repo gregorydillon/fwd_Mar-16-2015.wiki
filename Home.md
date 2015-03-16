@@ -8,4 +8,5 @@ A youtube that I'm finding helpful, Derek Banas
 https://www.youtube.com/watch?v=_iRIPJHrdXg
 
 ***
-A
+Example
+$("td)  // select all table rows
